@@ -1,0 +1,36 @@
+pipeline {
+    agent any   // Runs on any available agent
+
+    stages {
+        stage('Build') {
+            steps {
+                echo 'Building the project...'
+                // Example: compile code
+                // sh 'mvn clean install'
+            }
+        }
+
+        stage('Test') {
+            steps {
+                echo 'Running tests...'
+                // Example: run unit tests
+                // sh 'mvn test'
+            }
+        }
+
+        stage('Deploy') {
+            steps {
+                echo 'Deploying application...'
+                // Example: deploy to server
+                // sh 'scp target/*.jar user@server:/deployments/'
+            }
+        }
+    }
+}
+
+
+
+
+
+
+
